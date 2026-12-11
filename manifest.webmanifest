@@ -1,0 +1,18 @@
+{
+  "name": "ソフトテニス ダブルス乱数表",
+  "short_name": "乱数表",
+  "description": "ポジション・指定ペア・試合数の偏りを考えて、ソフトテニスのダブルスの組み合わせを自動で作ります。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#123f78",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
