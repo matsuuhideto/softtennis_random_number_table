@@ -18,10 +18,11 @@ self.addEventListener('install', e => {
   e.waitUntil(caches.open(APP).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });
 
+// 同じドメイン（github.io）のほかのアプリの保存分は消さない。消すのは、このアプリの古い版だけ
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => k !== APP && k !== FONT).map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => k.startsWith('ranshu-') && k !== APP && k !== FONT).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
